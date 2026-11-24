@@ -8358,9 +8358,7 @@ msgstr ""
 msgid ""
 "Never show individual assessment results, but show overall assessment "
 "results after due date"
-msgstr ""
-"Никогда не показывайте результаты индивидуального оценивания, но показывайте"
-" общие результаты оценивания после срока сдачи."
+msgstr "Не показывать результаты заданий. Общий балл сразу виден в «Прогрессе»"
 
 #: cms/templates/js/show-correctness-editor.underscore:43
 msgid ""
@@ -8368,9 +8366,8 @@ msgid ""
 " due date. However, once the due date passes, they can see their overall "
 "score for the subsection on the Progress page."
 msgstr ""
-"Слушатели не видят правильность ответов на уровне вопросов или оценки до или"
-" после срока сдачи. Однако, как только срок сдачи истекает, они могут "
-"увидеть свою общую оценку за подраздел на странице Прогресса."
+"Учащийся не видит, верный ли ответ и сколько баллов за каждое задание. Общий"
+" балл подраздела виден на странице «Прогресс» сразу, не дожидаясь срока сдачи."
 
 #: cms/templates/js/signatory-details.underscore:9
 #: cms/templates/js/signatory-editor.underscore:8
