@@ -11727,7 +11727,7 @@ msgstr ""
 
 #: xmodule/capa_block.py:215 xmodule/capa_block.py:505
 msgid "Last Score"
-msgstr "Последний счет"
+msgstr "Результат последней попытки"
 
 #: xmodule/capa_block.py:216 xmodule/capa_block.py:506
 msgid "First Score"
@@ -14776,7 +14776,7 @@ msgstr ""
 
 #: lms/templates/vert_module.html
 msgid "Past due"
-msgstr "Просрочено"
+msgstr "Срок сдачи истёк"
 
 #: lms/templates/vert_module.html
 #, python-brace-format

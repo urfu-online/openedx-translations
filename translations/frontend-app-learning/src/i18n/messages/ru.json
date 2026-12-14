@@ -72,7 +72,7 @@
   "learn.coursewareSearch.filter:other": "Другое",
   "learning.dates.badge.completed": "Завершено",
   "learning.dates.badge.dueNext": "Следующий",
-  "learning.dates.badge.pastDue": "Просрочено",
+  "learning.dates.badge.pastDue": "Срок сдачи истёк",
   "learning.dates.title": "Важные даты",
   "learning.dates.badge.today": "Сегодня",
   "learning.dates.badge.unreleased": "Еще не выпущено",
